@@ -1,4 +1,1 @@
-## Hi there, I'm Renad 👋!
-
-+ Fresh CS Graduate with Class Honors 
-+ Interested In AI and Software Development
++ Computer Science graduate interested in cloud engineering and AI. I learn by building.
